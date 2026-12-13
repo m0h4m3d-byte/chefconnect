@@ -9,24 +9,21 @@ document.addEventListener('DOMContentLoaded', () => {
             description: "A quick and flavorful stir-fry with tender chicken and crisp vegetables, perfect for a weeknight meal.",
             ingredients: "Chicken breast, Bell peppers, Onions, Soy sauce, Ginger, Garlic, Chili flakes, Broccoli",
             instructions: "1. Slice chicken and vegetables. 2. Sauté chicken until browned. 3. Add vegetables and stir-fry. 4. Add sauce and simmer.",
-            imageUrl: "https://via.placeholder.com/250x150?text=Spicy+Chicken+Stir-fry",
-            source: "ChefConnect Community"
+            imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_stir_fry.jpg?width=600", source: "ChefConnect Community"
         },
         {
             title: "Mediterranean Lentil Soup",
             description: "Hearty and nutritious lentil soup packed with Mediterranean flavors, fresh herbs, and vegetables.",
             ingredients: "Brown lentils, Carrots, Celery, Onions, Diced tomatoes, Vegetable broth, Spinach, Cumin, Coriander",
             instructions: "1. Sauté aromatics. 2. Add lentils, broth, and tomatoes; simmer. 3. Stir in spinach. 4. Season and serve.",
-            imageUrl: "https://via.placeholder.com/250x150?text=Mediterranean+Lentil+Soup",
-            source: "Grandma's Kitchen"
+            imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Amy%27s_lentil_vegetable_soup.jpg?width=600", source: "Grandma's Kitchen"
         },
         {
             title: "Classic Chocolate Chip Cookies",
             description: "The timeless favorite: warm, gooey chocolate chip cookies with a perfect crispy edge and soft center.",
             ingredients: "All-purpose flour, Baking soda, Salt, Unsalted butter, Granulated sugar, Brown sugar, Eggs, Vanilla extract, Chocolate chips",
             instructions: "1. Cream butter and sugars. 2. Beat in eggs and vanilla. 3. Mix dry ingredients, then add to wet. 4. Fold in chocolate chips. 5. Bake until golden.",
-            imageUrl: "https://via.placeholder.com/250x150?text=Chocolate+Chip+Cookies",
-            source: "Traditional Recipe"
+            imageUrl: "https://commons.wikimedia.org/wiki/Special:FilePath/Choc-Chip-Cookie.jpg?width=600", source: "Traditional Recipe"
         }
     ];
 
