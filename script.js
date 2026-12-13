@@ -29,17 +29,21 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Function to load recipes from localStorage or use defaults
     const loadRecipes = () => {
-        const recipes = JSON.parse(localStorage.getItem('chefConnectRecipes'));
+        let recipes = JSON.parse(localStorage.getItem('chefConnectRecipes'));
         if (!recipes || recipes.length === 0) {
             localStorage.setItem('chefConnectRecipes', JSON.stringify(defaultRecipes));
             return defaultRecipes;
         }
+        let changed = false;
+        recipes = recipes.map(r => {
+            if (r.imageUrl && r.imageUrl.includes('via.placeholder.com')) {
+                const match = defaultRecipes.find(d => d.title === r.title);
+                if (match) { changed = true; return { ...r, imageUrl: match.imageUrl }; }
+            }
+            return r;
+        });
+        if (changed) localStorage.setItem('chefConnectRecipes', JSON.stringify(recipes));
         return recipes;
-    };
-
-    // Function to save recipes to localStorage
-    const saveRecipes = (recipes) => {
-        localStorage.setItem('chefConnectRecipes', JSON.stringify(recipes));
     };
 
     // Function to display recipes in the DOM
